@@ -21,9 +21,11 @@ The solution is fully automated using advanced Excel formulas, structured tables
 
 The solution contains **2 main worksheets**:
 
-### 📅 1️⃣ Vacation Calendar (Interactive Format)
+### 📅 Vacation Calendar (Interactive Format)
 
 This sheet contains the visual and interactive vacation management interface.
+
+![Vacation Calendar](https://github.com/fcosolis/Simple-Employee-Vacation-Tracker-/blob/main/Screenshot%20(2).png)
 
 #### Key Features:
 
@@ -55,6 +57,8 @@ This allows the document to serve as a formal vacation request format.
 ### 📊 2️⃣ Records Sheet
 
 This sheet contains the structured database of the system, organized into three main tables:
+
+![Records Sheet](https://github.com/fcosolis/Simple-Employee-Vacation-Tracker-/blob/main/Screenshot.png)
 
 #### 👥 Employees Table
 
